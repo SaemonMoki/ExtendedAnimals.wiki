@@ -1,1 +1,1 @@
-Welcome to the ExtendedAnimals wiki!
+Welcome to the Genetic Animals wiki!
