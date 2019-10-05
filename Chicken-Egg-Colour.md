@@ -1,4 +1,4 @@
-![14 egg colours](https://i.imgur.com/fpD9uRd.png)
+Chickens make eggs in 14 different colours. 12 more shades are in development. Eggs have 13 shades of brown including "no brown" and each shade can be white or blue based as shown in the image. Darker eggs are often caused by dominant genes so to get darker eggs you must find a chicken with darker eggs. Blue is also dominant so if a chicken lays blue or green eggs it at least carries the gene for blue eggs.
+Egg colour is purely cosmetic and is only set by the genes of the chicken that laid it, a chick can grow up to lay a different colour egg than the one it hatched from.
 
-Chickens make eggs in 14 different colours.
-The left and right are white and blue versions respectively. The same genes that make a white egg brown makes blue eggs green. All egg colour adding genes are dominant.
+![26 egg colours](https://i.imgur.com/IjG3vRs.gif)
